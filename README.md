@@ -1,8 +1,8 @@
-## Colin K Thomas
+<img src="assets/banner.svg" width="100%" alt="Colin K Thomas. Backend, AI and robotics. Final-year CS at VIT, open to internships.">
 
-CS at VIT Chennai, class of 2027 · Kerala · [LinkedIn](https://www.linkedin.com/in/colin-k-thomas)
+CS at VIT Chennai, class of 2027 · India, open to relocating · [LinkedIn](https://www.linkedin.com/in/colin-k-thomas)
 
-Backend systems and robotics, mostly in Python and C++. I like finding out what breaks.
+I build backend systems, AI apps and robots, mostly in Python and C++. I like finding out what breaks.
 
 <table>
 <tr>
@@ -80,4 +80,25 @@ Finds water hyacinth with a camera and collects it from ponds. I designed, built
 
 ### Stack
 
-Python, C++, TypeScript, SQL · FastAPI, PostgreSQL, Redis, MQTT · Docker, AWS, GitHub Actions · ESP32, FreeRTOS, Jetson
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Jetson](https://img.shields.io/badge/Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white)
+
+### Outside of code
+
+- Piano and guitar
+- Calisthenics and karate
+- Custom ROMs on my phones, and pushing Linux further than it wants to go (that's how linuxcru started)
+- Building electronics since I was a kid
