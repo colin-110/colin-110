@@ -2,7 +2,7 @@
 
 CS at VIT Chennai, class of 2027 · India, open to relocating · [LinkedIn](https://www.linkedin.com/in/colin-k-thomas)
 
-I build backend systems, AI apps and robots, mostly in Python and C++. I like finding out what breaks.
+I build backend systems, AI apps and robots, mostly in Python. I like finding out what breaks.
 
 <table>
 <tr>
@@ -81,7 +81,6 @@ Finds water hyacinth with a camera and collects it from ponds. I designed, built
 ### Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white)
