@@ -95,10 +95,3 @@ Finds water hyacinth with a camera and collects it from ponds. I designed, built
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![Jetson](https://img.shields.io/badge/Jetson-76B900?style=flat-square&logo=nvidia&logoColor=white)
-
-### Outside of code
-
-- Piano and guitar
-- Calisthenics and karate
-- Custom ROMs on my phones, and pushing Linux further than it wants to go (that's how linuxcru started)
-- Building electronics since I was a kid
