@@ -1,6 +1,6 @@
-<img src="assets/banner.svg" width="100%" alt="Colin K Thomas. Backend, AI and robotics. Final-year CS at VIT, open to internships.">
+<img src="assets/banner.svg" width="100%" alt="Colin K Thomas. Backend, AI and robotics. Final-year CS at VIT.">
 
-CS at VIT Chennai, class of 2027 · India, open to relocating · [LinkedIn](https://www.linkedin.com/in/colin-k-thomas)
+CS at VIT Chennai, class of 2027 · India · [LinkedIn](https://www.linkedin.com/in/colin-k-thomas)
 
 I build backend systems, AI apps and robots, mostly in Python. I like finding out what breaks.
 

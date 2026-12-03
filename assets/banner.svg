@@ -37,6 +37,6 @@
     <text x="64" y="112" font-size="54" font-weight="700" fill="#f8fafc">Colin K Thomas</text>
     <rect x="66" y="132" width="120" height="4" rx="2" fill="url(#accent)"/>
     <text x="64" y="176" font-size="26" font-weight="600" fill="#cbd5e1">Backend <tspan fill="#64748b">·</tspan> AI <tspan fill="#64748b">·</tspan> Robotics</text>
-    <text x="64" y="214" font-size="19" fill="#94a3b8">Final-year CS at VIT  ·  open to internships, can join now</text>
+    <text x="64" y="214" font-size="19" fill="#94a3b8">Final-year CS at VIT</text>
   </g>
 </svg>
