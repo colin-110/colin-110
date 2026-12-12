@@ -2,7 +2,7 @@
 
 I like building systems that keep working when things break, and AI that has to show where its answers come from. Almost everything below has a live demo. Click around and try to break it.
 
-**Now** · looking for a backend / AI internship from January 2027 · building an app for a small meat shop near home, in English and Malayalam
+**Now** · looking for a backend / AI internship from January 2027 · one of my apps is used every day by a real shop to keep its accounts
 
 [LinkedIn](https://www.linkedin.com/in/colin-k-thomas) · [LeetCode](https://leetcode.com/u/OKTRBpaERN/)
 
