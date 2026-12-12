@@ -1,16 +1,8 @@
 <img src="assets/banner.svg" width="100%" alt="Colin K Thomas. Backend and AI engineer. Final-year CS at VIT.">
 
-<a href="https://github.com/colin-110"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=7DD3FC&vCenter=true&width=640&lines=I+kill+-9+my+own+servers+to+see+what+breaks.;I+make+LLMs+show+their+sources.;I+taught+a+60+Hz+laptop+screen+to+run+at+96+Hz.;I+built+a+boat+that+eats+pond+weeds." alt="I kill -9 my own servers to see what breaks. I make LLMs show their sources. I taught a 60 Hz laptop screen to run at 96 Hz. I built a boat that eats pond weeds."></a>
+I like building systems that keep working when things break, and AI that has to show where its answers come from. Almost everything below has a live demo. Click around and try to break it.
 
-```python
-colin = {
-    "based_in":       "Kerala, India",
-    "studying":       "CS @ VIT Chennai, class of 2027",
-    "builds":         ["backend systems", "AI apps that cite their sources"],
-    "favourite_test": "kill -9, mid-stream",
-    "looking_for":    "software internship (backend / AI), from January 2027",
-}
-```
+**Now** · looking for a backend / AI internship from January 2027 · building an app for a small meat shop near home, in English and Malayalam
 
 [LinkedIn](https://www.linkedin.com/in/colin-k-thomas) · [LeetCode](https://leetcode.com/u/OKTRBpaERN/)
 
@@ -80,6 +72,15 @@ Runs a 60 Hz laptop panel at 96 Hz on Wayland and X11 · CI fails below 90% cove
 </td>
 </tr>
 </table>
+
+### How they work
+
+Short write-ups inside each repo, on the parts I found hardest:
+
+- [Losing 0 readings when the robot, the server and the broker all get killed](https://github.com/colin-110/robot-fleet-platform#engineering-decisions)
+- [Catching numbers an LLM answer made up, without another model call](https://github.com/colin-110/lumen#engineering-decisions)
+- [A Redis job queue where every job runs exactly once](https://github.com/colin-110/meeting-summarizer#engineering-decisions)
+- [Getting the Linux kernel to accept a custom display EDID](https://github.com/colin-110/linux-cru#how-it-works)
 
 ### More projects
 
