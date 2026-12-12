@@ -1,10 +1,18 @@
 <img src="assets/banner.svg" width="100%" alt="Colin K Thomas. Backend and AI engineer. Final-year CS at VIT.">
 
-CS at VIT Chennai, class of 2027 · India · [LinkedIn](https://www.linkedin.com/in/colin-k-thomas)
+<a href="https://github.com/colin-110"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=7DD3FC&vCenter=true&width=640&lines=I+kill+-9+my+own+servers+to+see+what+breaks.;I+make+LLMs+show+their+sources.;I+taught+a+60+Hz+laptop+screen+to+run+at+96+Hz.;I+built+a+boat+that+eats+pond+weeds." alt="I kill -9 my own servers to see what breaks. I make LLMs show their sources. I taught a 60 Hz laptop screen to run at 96 Hz. I built a boat that eats pond weeds."></a>
 
-I build backend systems and AI apps in Python, test them hard and put them online. I like finding out what breaks.
+```python
+colin = {
+    "based_in":       "Kerala, India",
+    "studying":       "CS @ VIT Chennai, class of 2027",
+    "builds":         ["backend systems", "AI apps that cite their sources"],
+    "favourite_test": "kill -9, mid-stream",
+    "looking_for":    "software internship (backend / AI), from January 2027",
+}
+```
 
-**Open to software internships (backend / AI) from January 2027.**
+[LinkedIn](https://www.linkedin.com/in/colin-k-thomas) · [LeetCode](https://leetcode.com/u/OKTRBpaERN/)
 
 <table>
 <tr>
@@ -79,7 +87,7 @@ Runs a 60 Hz laptop panel at 96 Hz on Wayland and X11 · CI fails below 90% cove
 
 **Web and tools** · [Job tracker](https://github.com/colin-110/job_tracker) (Flask, JWT, React) · [NeetCode sync checker](https://github.com/colin-110/neetcode_leetcode_syncer) (Chrome extension)
 
-**Hardware** · Water hyacinth boat: camera-guided pond cleaner, built solo, ₹30,000 college funding (code private, patent filing in progress) · [Self-levelling platform](https://github.com/colin-110/esp32-self-levelling-platform) · [PID balancing platform](https://github.com/colin-110/mpu6050-servo-pid-controller) · [6-DOF kinematics simulator](https://github.com/colin-110/robot-kinematics-ik-simulator)
+**Hardware** · Water hyacinth boat: a camera-guided boat that eats pond weeds, built solo, ₹30,000 college funding (code private, patent filing in progress) · [Self-levelling platform](https://github.com/colin-110/esp32-self-levelling-platform) · [PID balancing platform](https://github.com/colin-110/mpu6050-servo-pid-controller) · [6-DOF kinematics simulator](https://github.com/colin-110/robot-kinematics-ik-simulator)
 
 ### Stack
 
