@@ -11,21 +11,20 @@ I build backend systems and AI apps in Python, test them hard and put them onlin
 <td width="50%" valign="top">
 <a href="https://robot-fleet-platform.vercel.app"><img src="assets/screens/fleetops.jpg" alt="FleetOps dashboard with fleet status, alarms and robots on the map"></a>
 
-**[FleetOps](https://github.com/colin-110/robot-fleet-platform)**: real-time fleet monitoring and control. FastAPI, MQTT, TimescaleDB, React.
+**[FleetOps](https://github.com/colin-110/robot-fleet-platform)**: live fleet monitoring and control.<br>
+0 readings lost in `kill -9` crash tests · 1,000 robots on one process · 55% less traffic
 
-- 0 readings lost when the robot, API and broker were killed with `kill -9` mid-stream
-- 1,000 simulated robots on one API process, at 35% of one CPU core
-- 55% fewer network messages: robots only send what the server can't predict
+<sub>FastAPI · MQTT · TimescaleDB · React</sub>
 
 **[Open the live fleet →](https://robot-fleet-platform.vercel.app)** <sub>login is pre-filled</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://lumen-three-nu.vercel.app"><img src="assets/screens/lumen.jpg" alt="Lumen comparing an invoice with a services agreement, with citations"></a>
 
-**[Lumen](https://github.com/colin-110/lumen)**: ask questions about contracts and invoices. Every answer cites its source. FastAPI, Qdrant, PostgreSQL, Celery, AWS.
+**[Lumen](https://github.com/colin-110/lumen)**: document Q&A where every answer cites its source.<br>
+Right passage in the top 10 for 22/22 test questions · flags numbers its source doesn't contain
 
-- Hybrid search (BM25 + vectors, reranked): right passage in the top 10 for 22 of 22 test questions
-- Flags any number in an answer that its cited passage doesn't contain, with no extra model call
+<sub>FastAPI · Qdrant · PostgreSQL · Celery · AWS</sub>
 
 **[Ask it something →](https://lumen-three-nu.vercel.app)** <sub>login is pre-filled</sub>
 </td>
@@ -34,17 +33,20 @@ I build backend systems and AI apps in Python, test them hard and put them onlin
 <td width="50%" valign="top">
 <a href="https://meeting-summarizer-recorder.vercel.app"><img src="assets/screens/meeting-summarizer.jpg" alt="Meeting Summarizer upload and record page"></a>
 
-**[Meeting Summarizer](https://github.com/colin-110/meeting-summarizer)**: record a meeting in your browser and get a transcript, summary and action items. FastAPI, MongoDB, Redis, LangChain.
+**[Meeting Summarizer](https://github.com/colin-110/meeting-summarizer)**: record a meeting, get a transcript, summary and action items.<br>
+Notes ready 14.8 s after Stop, down from 65.7 s · every job ran exactly once with 4 racing workers
 
-- Notes ready 14.8 s after you press Stop, instead of 65.7 s
-- Redis job queue where every job ran exactly once with 4 workers racing in tests
+<sub>FastAPI · MongoDB · Redis · LangChain · Whisper</sub>
 
 **[Record something →](https://meeting-summarizer-recorder.vercel.app)** <sub>no account needed</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/colin-110/linux-cru#installation"><img src="https://raw.githubusercontent.com/colin-110/linux-cru/main/docs/images/main-window.png" alt="linuxcru main window with a 96 Hz mode added"></a>
 
-**[linuxcru](https://github.com/colin-110/linux-cru)**: custom refresh rates on Linux. Runs my 60 Hz laptop panel at 96 Hz on Wayland and X11. CI fails below 90% test coverage.
+**[linuxcru](https://github.com/colin-110/linux-cru)**: custom refresh rates on Linux.<br>
+Runs a 60 Hz laptop panel at 96 Hz on Wayland and X11 · CI fails below 90% coverage
+
+<sub>Python · Qt · pytest</sub>
 
 **[Install it →](https://github.com/colin-110/linux-cru#installation)** <sub>one pipx command</sub>
 </td>
@@ -53,7 +55,9 @@ I build backend systems and AI apps in Python, test them hard and put them onlin
 <td width="50%" valign="top">
 <a href="https://drive.google.com/file/d/11Ns9VgLIaBC0U2QHDBuwt0iK0OEf-YCN/view?usp=drive_link"><img src="assets/screens/fkl-relationships.jpg" alt="Relationships tab: facts from an earnings presentation flagged as likely contradictions, each linked to its source page"></a>
 
-**[Fact Knowledge Layer](https://github.com/colin-110/fact-knowledge-layer)**: pulls facts out of PDFs with page-level evidence and catches reports that contradict each other.
+**[Fact Knowledge Layer](https://github.com/colin-110/fact-knowledge-layer)**: pulls facts out of PDFs and catches reports that contradict each other.
+
+<sub>FastAPI · SQLite · Chroma · LLMs</sub>
 
 **[Watch the demo →](https://drive.google.com/file/d/11Ns9VgLIaBC0U2QHDBuwt0iK0OEf-YCN/view?usp=drive_link)**
 </td>
@@ -62,17 +66,20 @@ I build backend systems and AI apps in Python, test them hard and put them onlin
 
 **[Papercut](https://github.com/colin-110/papercut)**: photos to PDF and back, in your browser. Nothing gets uploaded.
 
+<sub>React · TypeScript · pdf-lib</sub>
+
 **[Convert a photo →](https://colin-110-papercut.vercel.app)** <sub>no account needed</sub>
 </td>
 </tr>
 </table>
 
-### Also
+### More projects
 
-- **Water hyacinth boat**: finds water hyacinth with a camera and collects it from ponds. Designed, built and programmed solo; ₹30,000 college funding. Code private while a patent application is prepared.
-- [Job tracker](https://github.com/colin-110/job_tracker): applications by status, with JWT login. Flask, SQLite, React
-- [NeetCode sync checker](https://github.com/colin-110/neetcode_leetcode_syncer): Chrome extension for problems ticked on NeetCode but not solved on LeetCode
-- [Algal bloom forecasting](https://github.com/colin-110/hab_project_ml) · [Intrusion detection](https://github.com/colin-110/Hybrid_IDS_ml_crypto) · [Self-levelling platform](https://github.com/colin-110/esp32-self-levelling-platform)
+**AI / ML** · [Algal bloom forecasting](https://github.com/colin-110/hab_project_ml) (XGBoost on satellite data) · [Hybrid intrusion detection](https://github.com/colin-110/Hybrid_IDS_ml_crypto) (Random Forest + Isolation Forest) · [RL navigation](https://github.com/colin-110/robot_learning_navigation) (Q-learning, in progress)
+
+**Web and tools** · [Job tracker](https://github.com/colin-110/job_tracker) (Flask, JWT, React) · [NeetCode sync checker](https://github.com/colin-110/neetcode_leetcode_syncer) (Chrome extension)
+
+**Hardware** · Water hyacinth boat: camera-guided pond cleaner, built solo, ₹30,000 college funding (code private, patent filing in progress) · [Self-levelling platform](https://github.com/colin-110/esp32-self-levelling-platform) · [PID balancing platform](https://github.com/colin-110/mpu6050-servo-pid-controller) · [6-DOF kinematics simulator](https://github.com/colin-110/robot-kinematics-ik-simulator)
 
 ### Stack
 
